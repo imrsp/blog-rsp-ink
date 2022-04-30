@@ -32,9 +32,8 @@ hasCJKLanguage: true
 
 outputFormats:
   RSS:
-    mediatype: "application/rss"
+    mediatype: "application/rss+xml"
     baseName: "feed"
-
 
 permalinks:
     post: /:year/:month/:day/:slug

@@ -1,7 +1,8 @@
 ---
 title: About
+slug: about
 description: 不提供个人简介
-date: '2003-09-10'
+date: 2003-09-10
 menu:
     main: 
         weight: 1

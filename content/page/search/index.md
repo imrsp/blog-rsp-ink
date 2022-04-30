@@ -1,7 +1,8 @@
 ---
-title: "Search"
-slug: "search"
-layout: "search"
+title: Search
+date: 1970-01-01
+slug: search
+layout: search
 outputs:
     - html
     - json

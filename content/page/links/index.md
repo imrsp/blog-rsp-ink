@@ -1,5 +1,7 @@
 ---
 title: Links
+slug: links
+date: 1970-01-01
 links:
   - title: Heterotopia
     description: A place to record some information related with particle accelerator control system.
