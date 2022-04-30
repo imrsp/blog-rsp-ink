@@ -1,0 +1,19 @@
+{{- $ThemeVersion := "3.11.0" -}}
+<footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        {{ if and (.Site.Params.footer.since) (ne .Site.Params.footer.since (int (now.Format "2006"))) }}
+            {{ .Site.Params.footer.since }} - 
+        {{ end }}
+        {{ now.Format "2006" }} Simon Blog
+    </section>
+    
+    <section class="powerby">
+        {{ with .Site.Params.footer.customText }}
+            {{ . | safeHTML }} <br/>
+        {{ end }}
+
+        <section>禁止转载</a> | <a href="https://rsp.ink/1970/01/01/copyright.html">著作权声明</a> | <a href="/rss">RSS订阅</a></section>
+
+    </section>
+</footer>

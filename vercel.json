@@ -1,0 +1,13 @@
+{
+    "redirects": [
+      {
+        "source": "/:slug\\.html",
+        "destination": "/:slug/"
+      },
+
+      {
+        "source": "/rss",
+        "destination": "/feed.xml"
+      }
+    ]
+  }

@@ -1,0 +1,53 @@
+toggleMenu:
+    other: 切换菜单
+
+darkMode:
+    other: Dark Mode
+
+article:
+    back:
+        other: Back
+
+    tableOfContents:
+        other: 目录
+
+    relatedContents:
+        other: 相似标签
+
+    lastUpdatedOn:
+        other: 最后更新于
+
+    readingTime:
+        other: "阅读时长: {{ .Count }} 分钟"
+
+notFound:
+    title:
+        other: "404" 
+    subtitle:
+        other: "啊哦，您所访问的页面不见惹，试试搜索吧 :("
+
+widget:
+    archives:
+        title:
+            other: Archives
+
+        more:
+            other: More
+
+    tagCloud:
+        title:
+            other: Tags
+
+    categoriesCloud:
+        title:
+            other: Categories
+
+search:
+    title:
+        other: Search
+
+    placeholder:
+        other: Type something . . .
+
+    resultTitle:
+        other: "#PAGES_COUNT 个结果 （用时 #TIME_SECONDS 秒）"
