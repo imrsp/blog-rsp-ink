@@ -151,6 +151,8 @@ params:
     widgets:
         homepage:
             - type: search
+            - type: promote
+            - type: author
             - type: categories
               params:
                   limit: 10
@@ -214,12 +216,12 @@ menu:
           params:
               icon: brand-facebook
 
-        - identifier: Matters
+        - identifier: RSS
           weight: 4
-          name: Matters
-          url: https://matters.news/@imrsp
+          name: RSS
+          url: /rss
           params:
-              icon: brand-medium
+              icon: rss
 
 related:
     includeNewer: true
@@ -239,7 +241,7 @@ markup:
             unsafe: true
     tableOfContents:
         endLevel: 4
-        ordered: true
+        ordered: false
         startLevel: 2
     highlight:
         noClasses: false

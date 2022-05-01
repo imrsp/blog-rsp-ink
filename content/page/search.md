@@ -1,6 +1,6 @@
 ---
-title: Search
-date: 1970-01-01
+title: 搜索
+hidden: true
 slug: search
 layout: search
 outputs:

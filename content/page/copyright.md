@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 著作权声明
-date: 1970-01-01
+hidden: true
 layout: copyright
 slug: copyright
 author: Simon

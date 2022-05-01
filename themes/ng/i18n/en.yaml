@@ -44,16 +44,24 @@ widget:
     archives:
         title:
             other: Archives
-
         more:
             other: More
 
+    promoteCloud:
+        title:
+            other: Media
+    authorCloud:
+        title:
+            other: Authors
     tagCloud:
         title:
             other: Tags
     categoriesCloud:
         title:
             other: Categories
+    author:
+        title:
+            other: Authors
 
 search:
     title:

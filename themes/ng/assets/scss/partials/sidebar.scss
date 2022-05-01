@@ -71,7 +71,8 @@
     width: 100%;
     display: none;
     flex-direction: column;
-    gap: var(--widget-separation);
+    margin-bottom: 25px;
+    gap: 20px;
 
     &.sticky {
         top: 0;

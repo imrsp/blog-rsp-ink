@@ -1,11 +1,11 @@
 ---
-title: Archives
-date: 1970-01-01
+title: 栏目
+hidden: true
 layout: archives
 slug: archives
 menu:
     main:
         weight: 2
         params: 
-            icon: archives
+            icon: template
 ---

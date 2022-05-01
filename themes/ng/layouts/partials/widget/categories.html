@@ -2,9 +2,9 @@
 {{- $limit := default 10 .Params.limit -}}
 <section class="widget tagCloud">
     <div class="widget-icon">
-        {{ partial "helper/icon" "categories" }}
-    </div>
+        {{ partial "helper/icon" "template" }}
     <h2 class="widget-title section-title">{{ T "widget.categoriesCloud.title" }}</h2>
+    </div>
 
     <div class="tagCloud-tags">
         {{ range first $limit $context.Site.Taxonomies.categories.ByCount }}
