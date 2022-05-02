@@ -151,8 +151,8 @@ params:
     widgets:
         homepage:
             - type: search
-            - type: promote
-            - type: author
+            #- type: promote
+            #- type: author
             - type: categories
               params:
                   limit: 10
