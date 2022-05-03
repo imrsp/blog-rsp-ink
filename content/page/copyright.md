@@ -1,8 +1,9 @@
 ---
-layout: post
+layout: copyright
 title: 著作权声明
 hidden: true
-layout: copyright
+comments: false
+toc: false
 slug: copyright
 author: Simon
 cover: 'https://cdn.rspstudio.cn/image/blogassets/copyright.jpg'
