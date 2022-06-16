@@ -113,7 +113,7 @@ params:
                 - url
             placeholder:
             locale:
-                admin: Admin
+                admin: imrsp
 
         twikoo:
             envId:
