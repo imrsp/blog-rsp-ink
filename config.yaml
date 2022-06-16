@@ -209,12 +209,12 @@ menu:
           params:
               icon: brand-instagram
 
-        - identifier: Facebook
+        - identifier: Telegram
           weight: 3
-          name: Facebook
-          url: https://www.facebook.com/lpsrsp
+          name: Telegram
+          url: https://t.me/rsp_ink
           params:
-              icon: brand-facebook
+              icon: brand-telegram
 
         - identifier: RSS
           weight: 4
