@@ -72,7 +72,7 @@ params:
 
     comments:
         enabled: true
-        provider: waline
+        provider: disqus
 
         disqusjs:
             shortname:
@@ -101,7 +101,7 @@ params:
 
         # Waline client configuration see: https://waline.js.org/en/reference/client.html
         waline:
-            serverURL: https://p7g8g9pa.api.lncldglobal.com
+            serverURL: https://p7g8g9pa.api.lncldglobal.com/
             lang:
             visitor:
             avatar:
