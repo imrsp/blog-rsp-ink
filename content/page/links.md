@@ -11,7 +11,7 @@ links:
   - title: 智识@IdeoBook™ - 文章评论 · 读书随笔 · 文化资讯
     description: 智识 @IdeoBook™ 网站由沈明创建于 2004 年 5 月，是一个人文、社会科学研究及文化资讯网站，刊载学术作品、评论随笔、读书杂谈、时事评析等。
     website: http://www.ideobook.com/
-    image: https:/cdn.rspstudio.cn/image/blogassets/ideobook-seal.png
+    image: https://cdn.rspstudio.cn/image/blogassets/ideobook-seal.png
 menu:
     main: 
         weight: 4
