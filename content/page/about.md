@@ -1,7 +1,7 @@
 ---
 title: 关于
 slug: about
-description: "Status: Single"
+description: "status: Single"
 date: 2003-09-10
 hidden: true
 menu:
