@@ -1,7 +1,7 @@
 ---
 title: 关于
 slug: about
-description: "<font color="#28E76A">status: Single</font>"
+description: '<font color="#28E76A">status: Single</font>'
 date: 2003-09-10
 hidden: true
 menu:
