@@ -44,7 +44,7 @@ params:
         - post
     featuredImageField: image
     rssFullContent: true
-    favicon: "https:/cdn.rspstudio.cn/image/blogassets/favicon.ico"
+    favicon: "https://cdn.rspstudio.cn/image/blogassets/favicon.ico"
 
     footer:
         since: 2013
