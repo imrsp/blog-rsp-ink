@@ -2,12 +2,12 @@ baseurl: https://rsp.ink
 languageCode: zh-cn
 theme: ng
 paginate: 5
-title: Samaritan Manasseh - Simon Blog
+title: Simon Blog - Writing, Review, Life
 
 languages:
     zh-cn:
         languageName: 中文
-        title: Samaritan Manasseh - Simon Blog
+        title: Simon Blog - Writing, Review, Life
         weight: 1
 
 
