@@ -30,6 +30,8 @@ hasCJKLanguage: true
 #        - :filename
 #        - :default
 
+enableRobotsTXT: true
+
 outputFormats:
   RSS:
     mediatype: "application/rss+xml"
