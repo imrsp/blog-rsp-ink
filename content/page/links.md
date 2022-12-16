@@ -4,6 +4,14 @@ slug: links
 toc: false
 hidden: true
 links:
+  - title: Arts of Simon
+    description: Simon's album, capturing the complex emotions and fragments of life, that remind me of the only immortal flow of life.
+    website: https://album.rsp.ink/
+    image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
+  - title: Simon Blog Podcast Network
+    description: My podcasts.
+    website: https://sbpn.rsp.ink/
+    image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Heterotopia
     description: A place to record some information related with particle accelerator control system.
     website: https://sdcswd.wang/
