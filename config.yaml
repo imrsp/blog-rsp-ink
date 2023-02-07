@@ -159,7 +159,7 @@ params:
                   limit: 10
             - type: tag-cloud
               params:
-                  limit: 15
+                  limit: 12
             - type: promote
         page:
             - type: toc
