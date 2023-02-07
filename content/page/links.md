@@ -4,12 +4,16 @@ slug: links
 toc: false
 hidden: true
 links:
+  - title: Telegram 通知频道
+    description: 同步我的博客，以及更多。欢迎转发本频道给你的朋友~
+    website: https://t.me/rsp_ink
+    image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Arts of Simon
-    description: Simon's album, capturing the complex emotions and fragments of life, that remind me of the only immortal flow of life.
+    description: Capturing the complex emotions and fragments of life, that remind me of the only immortal flow of life.
     website: https://album.rsp.ink/
     image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Simon Blog Podcast Network
-    description: My podcasts.
+    description: Subscribe my podcasts.
     website: https://sbpn.rsp.ink/
     image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Heterotopia
