@@ -9,7 +9,7 @@ links:
     website: https://t.me/rsp_ink
     image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Arts of Simon
-    description: Capturing the complex emotions and fragments of life, that remind me of the only immortal flow of life.
+    description: Capturing the complex emotions and fragments, that remind me of the only immortal flow of life.
     website: https://album.rsp.ink/
     image: https://cdn.rspstudio.cn/image/blogassets/favicon.ico
   - title: Simon Blog Podcast Network
