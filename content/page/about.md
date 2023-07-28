@@ -1,7 +1,7 @@
 ---
 title: 关于
 slug: about
-description: 'status: Single'
+description: 'about'
 date: 1901-06-04
 hidden: true
 menu:
@@ -11,16 +11,13 @@ menu:
             icon: mood-smile
 ---
 
-Simon "Jingzhi" Rao，字敬之。欢迎使用邮件和我聊天😄
+Simon "Jingzhi" Rao，字敬之。
 
-推荐使用浏览器的阅读模式，也可以订阅本站的 RSS Feed。
+欢迎使用邮件和我聊天😄
 
-欢迎 debug 错别字/病句/可以优化的句子！请于邮件告诉我。主题 [Blog Debug]
+推荐使用浏览器的阅读模式，也可以订阅本站的 RSS Feed / Telegram 通知频道。
 
-我的其它站点：
-- Placeholder
-- Placeholder
-- Placeholder
+欢迎 debug 事实错别字/病句/可以优化的句子！请于邮件告诉我。主题 [Blog Debug]
 
 <section class="powerby">
         Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
